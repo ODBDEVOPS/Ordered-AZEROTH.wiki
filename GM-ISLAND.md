@@ -4,10 +4,10 @@
 # Infos Chunk 
 Chunk (8, 8) flat index: (136) of tile (1 , 1)
 area ID: 876 ("GM Island")
-flags: 
+## flags: 
 shadows 
 textures used: 4
-textures:
+## textures:
 1: tileset/feralas/feralasdirt.blp
 1: tileset/feralas/feralasrockbrown.blp
 1: tileset/feralas/feralasbrushroots.blp
