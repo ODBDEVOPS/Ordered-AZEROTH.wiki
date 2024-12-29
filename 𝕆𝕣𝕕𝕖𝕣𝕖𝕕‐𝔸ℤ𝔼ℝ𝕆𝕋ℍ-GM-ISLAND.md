@@ -11,6 +11,8 @@
 
 > **textures:**
 * 1: tileset/feralas/feralasdirt.blp
+![image](https://github.com/user-attachments/assets/2e1d79d0-417b-4d3c-94b0-a4863e5e51e7)
+
 * 1: tileset/feralas/feralasrockbrown.blp
 * 1: tileset/feralas/feralasbrushroots.blp
 * 1: tileset/feralas/feralasbrush.blp
