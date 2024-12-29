@@ -49,3 +49,19 @@
 * 19: dungeons/textures/floor/mm_mm_sidewalk_01.blp
 * 20: dungeons/textures/floor/deadminesrug01.blp
 
+# tree
+filename: world/kalimdor/feralas/passivedoodads/tree/feralastree04.m2
+unique ID: 359752
+position X/Y/Z: {837.044 , 19.567 , 776.842}
+rotation X/Y/Z: {0 , -83.5127 , 0}
+scale: 0.616211
+server position X/Y/Z: {16289.8, 16229.6, 19.567}
+server orientation: 1.68402
+textures Used: 6
+size category: 307.596
+1: world/kalimdor/feralas/passivedoodads/tree/johnnyhangingvine02.blp
+2: world/kalimdor/feralas/passivedoodads/tree/feralastreetop_blue01.blp
+3: world/kalimdor/feralas/passivedoodads/tree/feralastreetrunk02_128.blp
+4: world/kalimdor/feralas/passivedoodads/tree/feralastreevine01.blp
+5: dungeons/textures/trees/kalidartreefern01.blp
+6: world/kalimdor/feralas/passivedoodads/tree/feralastreetrunk03.blp
