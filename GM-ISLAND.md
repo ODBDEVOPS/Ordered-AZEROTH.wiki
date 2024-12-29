@@ -12,4 +12,34 @@
 * > 1: tileset/feralas/feralasrockbrown.blp
 * > 1: tileset/feralas/feralasbrushroots.blp
 * > 1: tileset/feralas/feralasbrush.blp
+# OBJ filename: world/wmo/azeroth/buildings/guildhouses/guildhousea.wmo
+## unique ID: 359748
+## position X/Y/Z: {782.558, 14.0954, 842.544}
+rotation X/Y/Z: {0, 84.5, 0}
+WMO Id: 1670
+doodad set: 0
+name set: 0
+server position X/Y/Z: {16224.1, 16284.1, 14.0954}
+server orientation: 4.6164
+textures used: 20
+1: dungeons/textures/walls/mm_strmwnd_int_wall_01.blp
+2: dungeons/textures/walls/mm_strmwnd_wall_04.blp
+3: dungeons/textures/ceiling/mm_strmwnd_int_ceiling_01.blp
+4: dungeons/textures/ceiling/mm_strmwnd_int_ceiling_02.blp
+5: dungeons/textures/floor/mm_strmwnd_int_floor_01.blp
+6: dungeons/textures/floor/mm_strmwnd_int_floor_02.blp
+7: dungeons/textures/trim/mm_strmwnd_int_trim_01.blp
+8: dungeons/textures/decoration/mm_strmwnd_int_furniture_01.blp
+9: dungeons/textures/wood/mm_woodroof_01.blp
+10: dungeons/textures/walls/mm_strmwnd_int_wall_02.blp
+11: dungeons/textures/trim/mm_strmwnd_trim_02.blp
+12: dungeons/textures/trim/mm_strmwnd_trim_01.blp
+13: dungeons/textures/walls/mm_strmwnd_wall_02.blp
+14: dungeons/textures/walls/mm_strmwnd_wall_03.blp
+15: dungeons/textures/walls/mm_strmwnd_wall_06.blp
+16: dungeons/textures/windows/mm_strmwnd_windows_01.blp
+17: dungeons/textures/roof/mm_strmwnd_roof_02.blp
+18: dungeons/textures/trim/mm_strmwnd_supports_01.blp
+19: dungeons/textures/floor/mm_mm_sidewalk_01.blp
+20: dungeons/textures/floor/deadminesrug01.blp
 
