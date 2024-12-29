@@ -5,6 +5,8 @@
 *  > Chunk (8, 8) flat index: (136) of tile (1 , 1)
 *  > area ID: 876 ("GM Island")
 flags: 
+***
+
 *  > shadows 
 *  > textures used: 4
 textures:
