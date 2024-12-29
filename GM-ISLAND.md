@@ -50,6 +50,8 @@
 * 20: dungeons/textures/floor/deadminesrug01.blp
 
 # tree
+![image](https://github.com/user-attachments/assets/8c265b17-1240-4e66-bd61-63c7666d7568)
+
 filename: world/kalimdor/feralas/passivedoodads/tree/feralastree04.m2
 unique ID: 359752
 position X/Y/Z: {837.044 , 19.567 , 776.842}
