@@ -5,14 +5,17 @@
 > Chunk (8, 8) flat index: (136) of tile (1 , 1)
 
 > area ID: 876 ("GM Island")
+
 > **flags:** 
 *  shadows 
 *  textures used: 4
+
 > **textures:**
 * 1: tileset/feralas/feralasdirt.blp
 * 1: tileset/feralas/feralasrockbrown.blp
 * 1: tileset/feralas/feralasbrushroots.blp
 * 1: tileset/feralas/feralasbrush.blp
+
 # guildhousea.wmo
 * OBJ filename : world/wmo/azeroth/buildings/guildhouses/guildhousea.wmo
 ![image](https://github.com/user-attachments/assets/8756b5d4-a3bf-4db6-9bc4-da1239202345)
