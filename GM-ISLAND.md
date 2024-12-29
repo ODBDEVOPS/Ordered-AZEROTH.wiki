@@ -16,7 +16,7 @@
 * 1: tileset/feralas/feralasbrush.blp
 
 # guildhousea.wmo
-* OBJ filename : world/wmo/azeroth/buildings/guildhouses/guildhousea.wmo
+*  OBJ filename : world/wmo/azeroth/buildings/guildhouses/guildhousea.wmo
 ![image](https://github.com/user-attachments/assets/8756b5d4-a3bf-4db6-9bc4-da1239202345)
 
 * unique ID: 359748
