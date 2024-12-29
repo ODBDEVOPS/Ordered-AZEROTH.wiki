@@ -16,18 +16,18 @@
 * 1: tileset/feralas/feralasbrush.blp
 
 # guildhousea.wmo
-*  OBJ filename : world/wmo/azeroth/buildings/guildhouses/guildhousea.wmo
+> OBJ filename : world/wmo/azeroth/buildings/guildhouses/guildhousea.wmo
 ![image](https://github.com/user-attachments/assets/8756b5d4-a3bf-4db6-9bc4-da1239202345)
 
-* unique ID: 359748
-* position X/Y/Z: {782.558, 14.0954, 842.544}
-* rotation X/Y/Z: {0, 84.5, 0}
-* WMO Id: 1670
-* doodad set: 0
-* name set: 0
-* server position X/Y/Z: {16224.1, 16284.1, 14.0954}
-* server orientation: 4.6164
-## textures used: 20
+> unique ID: 359748
+> position X/Y/Z: {782.558, 14.0954, 842.544}
+> rotation X/Y/Z: {0, 84.5, 0}
+> WMO Id: 1670
+> doodad set: 0
+> name set: 0
+> server position X/Y/Z: {16224.1, 16284.1, 14.0954}
+> server orientation: 4.6164
+> textures used: 20
 * 1: dungeons/textures/walls/mm_strmwnd_int_wall_01.blp
 * 2: dungeons/textures/walls/mm_strmwnd_wall_04.blp
 * 3: dungeons/textures/ceiling/mm_strmwnd_int_ceiling_01.blp
