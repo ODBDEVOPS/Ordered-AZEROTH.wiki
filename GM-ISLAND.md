@@ -14,6 +14,8 @@
 * > 1: tileset/feralas/feralasbrush.blp
 # OBJ filename: 
 * world/wmo/azeroth/buildings/guildhouses/guildhousea.wmo
+![image](https://github.com/user-attachments/assets/8756b5d4-a3bf-4db6-9bc4-da1239202345)
+
 * unique ID: 359748
 * position X/Y/Z: {782.558, 14.0954, 842.544}
 * rotation X/Y/Z: {0, 84.5, 0}
